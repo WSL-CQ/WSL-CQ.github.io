@@ -2,7 +2,7 @@
 
 基于纯 HTML / CSS / JavaScript 构建的单页个人简历网站，托管于 GitHub Pages。
 
-- 在线访问：<https://wenshaunglu.github.io/>
+- 在线访问：<https://wsl-cq.github.io/>
 - 内容来源：`文霜露-深圳大学-简历.pdf`
 
 ## 页面结构
@@ -47,7 +47,7 @@ assets/avatar.jpg  # 原始头像（index.html 中已以 data URI 内联，便�
 
 ## 部署说明
 
-本仓库命名为 `Wenshaunglu.github.io`，GitHub Pages 会自动从 `main` 分支根目录发布，访问地址为 <https://wenshaunglu.github.io/>。
+本仓库命名为 `WSL-CQ.github.io`，GitHub Pages 会自动从 `main` 分支根目录发布，访问地址为 <https://wsl-cq.github.io/>。
 
 ---
 
